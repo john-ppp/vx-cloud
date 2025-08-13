@@ -1,0 +1,30 @@
+server:
+  port: 8080
+
+spring:
+  config:
+    import: nacos:
+  application:
+    name: vx-gateway
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 192.168.1.104:8848
+      config:
+        enabled: false
+        server-addr: 192.168.1.104:8848
+        file-extension: yaml
+
+# Redis 配置
+redis:
+  host: 47.92.102.244
+  port: 6379
+  password: Eapchina2005@1818
+  database: 9
+  timeout: 10000
+
+# 日志配置
+logging:
+  level:
+    com.vx: debug
+    org.springframework: warn

@@ -1,0 +1,17 @@
+spring:
+  config:
+    import: "optional:nacos:"
+  cloud:
+    nacos:
+      config:
+        enabled: true
+        server-addr: 192.168.1.104:8848
+        file-extension: yaml
+        namespace: dev
+        group: DEFAULT_GROUP
+        import-check:
+          enabled: false
+        shared-configs:
+          - data-id: common.yml
+            group: DEFAULT_GROUP
+            refresh: true

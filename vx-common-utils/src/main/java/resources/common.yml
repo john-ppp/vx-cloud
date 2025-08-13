@@ -1,0 +1,21 @@
+# 公共配置
+spring:
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 127.0.0.1:8848
+
+# Redis 配置
+redis:
+  host: 47.92.102.244
+  port: 6379
+  password: Eapchina2005@1818
+  database: 9
+  timeout: 10000
+
+# JWT 配置
+jwt:
+  secret: vx-secret-key
+  expiration: 86400
+  header: Authorization
+  token-start: Bearer
